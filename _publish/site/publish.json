@@ -1,0 +1,19 @@
+{
+  "currency": "грн",
+  "live": {
+    "skip": [
+      "README.md",
+      "tools/"
+    ],
+    "asis": [
+      "404.html"
+    ],
+    "pages": {
+      "index.html": "979d5dede6571a179f199ef50b18cf1d7fe78becde1fc2fddac3c9041a04a2e7",
+      "smereka.html": "202955f61faee99ced9b8d8a9a5fc94f8033170a39e4a61b10581ce1b1e604d5",
+      "yalivets.html": "b7e67a85c64070c58622db4f44245ad0f3e4d5886c7e8b545e818ea08a058740",
+      "kedryna.html": "3248f578adc660548f11b9093a7306bf2eb8234ffdf83b30824afa4cec9ff165",
+      "contacts.html": "04e5f78652a4c2537ef2d30e081448f7827926ec7bf01ba719ace6646fe4ebac"
+    }
+  }
+}
